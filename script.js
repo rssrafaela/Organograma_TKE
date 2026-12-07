@@ -743,6 +743,26 @@ const zones = [
 
 
   // ======================================================
+  // ZONA 12
+  // ======================================================
+  {
+    number: "12",
+    supervisor: {
+      name: "Willian Farias da Conceicao",
+      phone: "21971312809",
+      phoneFormatted: "(21) 97131-2809",
+      email: "willian.conceicao@tkelevator.com",
+    },
+    consultant: {
+      name: "Pedro Cassiano de Oliveira Neto",
+      phone: "21998881030",
+      phoneFormatted: "(21) 99888-1030",
+      email: "pedro.neto1@tkelevator.com",
+    },
+    neighborhoods: [],
+  },
+
+  // ======================================================
 
   // ZONA 13
 
