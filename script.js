@@ -712,11 +712,13 @@ const zones = [
 
       name: "Pedro Cassiano",
 
-      phone: "",
+      name: "Pedro Cassiano de Oliveira Neto",
+      
+      phone: "21998881030",
 
-      phoneFormatted: "",
+      phoneFormatted: "(21) 99888-1030",
 
-      email: "",
+      email: "pedro.neto1@tkelevator.com",
 
     },
 
